@@ -1,0 +1,7 @@
+NAME;SSEMPILA ARNOLD 
+REG NO;VU-BIT-2607-1064-DAY
+MY ROLE;l helped the group members in organizing the decisions for this coursework
+l helped the group to do the coding part in the course work
+l worked hand in hand with every group to commit in git hub account
+MY COMMITS; 5f3b5c2121cad874d0fb13e4938638a408aa948e
+            b75b06af265d489f9c7e479298309706c721770d
