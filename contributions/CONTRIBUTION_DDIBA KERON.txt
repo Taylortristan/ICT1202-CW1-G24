@@ -1,0 +1,9 @@
+Name: Ddiba Keron
+Registration number:VU-DIT-2607-1043-DAY
+Group:24
+Role:Flowchart Designer
+My contributions: Designed the flowchart for the Tent and Chair Hire calculator.
+                : Uploaded the flowchart PDF to the group repository
+                :Ran my personal test for row 
+                :Captured and uploaded my personal test screenshot
+                :Verified the total hire is cost of UGX730,000
