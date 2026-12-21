@@ -1,0 +1,29 @@
+GROUP G24 — CASE 34 EVENT AND VENUE HIRE, VERSION D
+PROBLEM ANALYSIS (IPO TABLE & RULES)
+
+INPUTS:
+- Number of tents (whole number, 0 to 20)
+- Number of chairs (whole number, 0 to 1000)
+- Distance zone (1 = within town, 2 = up to 30 km, 3 = over 30 km)
+
+PROCESS:
+1. Validate each input (reject non-numbers, out-of-range values, and empty orders).
+2. Determine tent rate by quantity band:
+   - 0 tents: rate = 0
+   - 1 to 4 tents: 120,000 UGX per tent
+   - 5 to 20 tents: 100,000 UGX per tent
+3. Determine chair rate by quantity band:
+   - 0 to 99 chairs: 1,000 UGX per chair
+   - 100 to 299 chairs: 800 UGX per chair
+   - 300 to 1000 chairs: 600 UGX per chair
+4. Determine transport fee by distance zone:
+   - Zone 1: 50,000 UGX
+   - Zone 2: 100,000 UGX
+   - Zone 3: 180,000 UGX
+5. Calculate:
+   tent_hire = tents * tent_rate
+   chair_hire = chairs * chair_rate
+   total = tent_hire + chair_hire + transport
+
+OUTPUT:
+- Hire slip/receipt showing receipt number, tent hire (with rate), chair hire (with rate), transport fee (with zone), and TOTAL in UGX.

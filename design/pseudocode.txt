@@ -1,0 +1,65 @@
+START
+    OUTPUT "Tent and Chair Hire Calculator"
+    OUTPUT "Client: A small events company"
+    OUTPUT "Group number: 24"
+
+    INPUT tents
+    IF tents is not a whole number OR tents < 0 OR tents > 20 THEN
+        OUTPUT "Rejected: Number of tents must be 0 to 20."
+        END
+    END IF
+
+    INPUT chairs
+    IF chairs is not a whole number OR chairs < 0 OR chairs > 1000 THEN
+        OUTPUT "Rejected: Number of chairs must be 0 to 1000."
+        END
+    END IF
+
+    INPUT zone
+    IF zone is not a whole number OR zone < 1 OR zone > 3 THEN
+        OUTPUT "Rejected: Distance zone must be 1, 2 or 3."
+        END
+    END IF
+
+    IF tents = 0 AND chairs = 0 THEN
+        OUTPUT "Rejected: The order must have at least one tent or chair."
+        END
+    END IF
+
+    IF tents = 0 THEN
+        tent_rate = 0
+    ELSE IF tents <= 4 THEN
+        tent_rate = 120000
+    ELSE
+        tent_rate = 100000
+    END IF
+
+    IF chairs <= 99 THEN
+        chair_rate = 1000
+    ELSE IF chairs <= 299 THEN
+        chair_rate = 800
+    ELSE
+        chair_rate = 600
+    END IF
+
+    IF zone = 1 THEN
+        transport = 50000
+    ELSE IF zone = 2 THEN
+        transport = 100000
+    ELSE
+        transport = 180000
+    END IF
+
+    tent_hire = tents * tent_rate
+    chair_hire = chairs * chair_rate
+    total = tent_hire + chair_hire + transport
+
+    receipt = last 6 digits of current time
+
+    OUTPUT "HIRE SLIP"
+    OUTPUT "Receipt No: G24-xxxxxx"
+    OUTPUT "Tent hire: UGX tent_hire (tents at tent_rate each)"
+    OUTPUT "Chair hire: UGX chair_hire (chairs at chair_rate each)"
+    OUTPUT "Transport: UGX transport (zone zone)"
+    OUTPUT "TOTAL: UGX total"
+END

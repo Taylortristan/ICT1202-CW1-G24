@@ -1,0 +1,31 @@
+DESIGN DECISION LOG — Group G24, Case 34 Version D
+
+Decision 1: How to store money amounts
+We chose: int, in whole UGX
+We also considered: float
+Why: UGX has no cents, and int avoids rounding errors on the slip.
+
+Decision 2: How to store the rates
+We chose: const int named constants (e.g., TENT_RATE_LOW)
+We also considered: hard-coding numbers in the if statements
+Why: Named constants make the rates easy to read and change in one place.
+
+Decision 3: How to choose the tent rate
+We chose: if / else-if on the number of tents
+We also considered: switch on a band code
+Why: The band depends on a range (<=4 vs >4), and if/else handles ranges naturally.
+
+Decision 4: How to choose the transport fee
+We chose: switch on the zone code (1, 2, 3)
+We also considered: if/else-if
+Why: The zone is a fixed category code, and switch is clean and readable for exact values.
+
+Decision 5: How to reject bad input
+We chose: check the return value of scanf and check range before calculating
+We also considered: checking only after the whole calculation
+Why: The client needs a helpful message naming the wrong input, and the program must not crash or print a wrong total.
+
+Decision 6: Output format
+We chose: printf with %-14s and %10d UGX so amounts line up
+We also considered: plain printf without width specifiers
+Why: A clear slip/receipt with lined-up labels and amounts earns the presentation marks.
