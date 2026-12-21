@@ -7,3 +7,4 @@ My contributions: Designed the flowchart for the Tent and Chair Hire calculator.
                 :Ran my personal test for row 
                 :Captured and uploaded my personal test screenshot
                 :Verified the total hire is cost of UGX730,000
+my commits af09d792b9f9cd995f5abcef8a086156cfdf4be5
