@@ -42,8 +42,30 @@ Name:              <member 5 full name>
 Reg. number:       <member 5 registration number>
 Role:              <member 5 role>
 
-(Add one block for every member of the group. Each member must also have a
-file in contributions/ and a personal test row screenshot in tests/.)
+Name:              <member 6 full name>
+Reg. number:       <member 6 registration number>
+Role:              <member 6 role>
+
+Name:              <member 7 full name>
+Reg. number:       <member 7 registration number>
+Role:              <member 7 role>
+
+Name:              <member 8 full name>
+Reg. number:       <member 8 registration number>
+Role:              <member 8 role>
+
+Name:              <member 8 full name>
+Reg. number:       <member 8 registration number>
+Role:              <member 8 role>
+
+Name:              <member 9 full name>
+Reg. number:       <member 9 registration number>
+Role:              <member 9 role>
+
+Name:              <member 10 full name>
+Reg. number:       <member 10 registration number>
+Role:              <member 10 role>
+
 
 ----------------------------------------------------------------------
 WHAT THE PROGRAM DOES
