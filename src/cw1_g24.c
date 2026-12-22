@@ -26,9 +26,11 @@ int main(void)
     const char *zone_name = "Unknown";
 
 
-    printf("Tent and Chair Hire Calculator\n");
-    printf("Client: A small events company\n");
-    printf("Group number: 24\n\n");
+    printf("=============================================\n");
+    printf("  EVENT AND VENUE HIRE CALCULATOR \n");
+    printf("  Client: Small Events Company \n");
+    printf("  Group No: 24 (Day Cohort)\n");
+    printf("=============================================\n\n");
 
     /* Each scanf returns 1 when it read a whole number.
        Anything else (for example letters) is rejected. */
