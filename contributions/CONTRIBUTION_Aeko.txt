@@ -15,3 +15,4 @@ My main commits with their short commit IDS
 b2188ff Add Version D tent and chair hire program
   19e94a9 Add test screenshots for rows 0 to 9
   9b6b2cf Add receipt number, rate lines and number check
+Git author name in older commits: aeabadi (same person, GitHub account Taylortristan)
