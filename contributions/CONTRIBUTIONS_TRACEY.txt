@@ -1,0 +1,12 @@
+Name: Tracey Kasemiire
+Reg. number: VU-BBC-2607-3265-DAY
+Role: Problem analyst and pseudocode writer
+
+What I produced:
+- analysis/analysis.txt (IPO table & rules)
+- design/pseudocode.txt
+- DESIGN_DECISIONS.txt
+- README.md corrections
+
+My main commits (short commit IDs):
+751a976 Add problem analysis, pseudocode, design decisions, and fix README for Case 34 Version D
