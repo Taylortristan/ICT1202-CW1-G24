@@ -38,9 +38,10 @@ Role:              <Arnold to confirm his role>
 Git author name:   arnoldgizi57
 Personal test row: 4 (tests/row4_<name>.png, still to be added)
 
-Name:              <member 5 full name>
-Reg. number:       <member 5 registration number>
-Role:              <member 5 role>
+Name:              Muyingo aldrine
+Reg. number:       VU-BBC-2607-4768-DAY
+Role:              Flowchart designer
+Git author name    aldrine-muyingo 
 
 Name:              <member 6 full name>
 Reg. number:       <member 6 registration number>
