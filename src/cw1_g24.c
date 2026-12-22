@@ -56,24 +56,17 @@ int main(void)
         return 1;
     }
 
-    printf("Enter distance zone (1, 2 or 3): ");
-    if (scanf("%d", &zone) != 1)
-    {
+        printf("Enter distance zone (1 = within town, 2 = up to 30 km, 3 = over 30 km): ");
+    if (scanf("%d", &zone) != 1 ||
+        (zone != ZONE_WITHIN_TOWN && zone != ZONE_UP_TO_30KM && zone != ZONE_OVER_30KM)) {
         printf("Rejected: Distance zone must be 1, 2 or 3.\n");
         return 1;
-    }
-    if (zone < 1 || zone > 3)
-    {
-        printf("Rejected: Distance zone must be 1, 2 or 3.\n");
-        return 1;
-    }
-
     if (tents == 0 && chairs == 0)
     {
         printf("Rejected: The order must have at least one tent or chair.\n");
         return 1;
     }
-
+        }
     /* Tent rate: the total number of tents sets the rate for every tent */
     if (tents == 0)
     {
