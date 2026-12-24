@@ -7,14 +7,9 @@ const int TENT_RATE_HIGH = 100000;  /* 5 to 20 tents, per tent   */
 const int CHAIR_RATE_1   = 1000;    /* 0 to 99 chairs, per chair */
 const int CHAIR_RATE_2   = 800;     /* 100 to 299 chairs         */
 const int CHAIR_RATE_3   = 600;     /* 300 to 1000 chairs        */
-
-/* Transport zones and charges */
-#define ZONE_WITHIN_TOWN   1
-#define ZONE_UP_TO_30KM    2
-#define ZONE_OVER_30KM     3
-#define TRANSPORT_ZONE1    50000
-#define TRANSPORT_ZONE2    100000
-#define TRANSPORT_ZONE3    180000
+const int TRANSPORT_1    = 50000;   /* zone 1, within town       */
+const int TRANSPORT_2    = 100000;  /* zone 2, up to 30 km       */
+const int TRANSPORT_3    = 180000;  /* zone 3, over 30 km        */
 
 int main(void)
 {
@@ -23,14 +18,9 @@ int main(void)
     int tent_hire, chair_hire, total;
     long receipt;
 
-    const char *zone_name = "Unknown";
-
-
-    printf("=============================================\n");
-    printf("  EVENT AND VENUE HIRE CALCULATOR \n");
-    printf("  Client: Small Events Company \n");
-    printf("  Group No: 24 (Day Cohort)\n");
-    printf("=============================================\n\n");
+    printf("Tent and Chair Hire Calculator\n");
+    printf("Client: A small events company\n");
+    printf("Group number: 24\n\n");
 
     /* Each scanf returns 1 when it read a whole number.
        Anything else (for example letters) is rejected. */
@@ -58,17 +48,24 @@ int main(void)
         return 1;
     }
 
-        printf("Enter distance zone (1 = within town, 2 = up to 30 km, 3 = over 30 km): ");
-    if (scanf("%d", &zone) != 1 ||
-        (zone != ZONE_WITHIN_TOWN && zone != ZONE_UP_TO_30KM && zone != ZONE_OVER_30KM)) {
+    printf("Enter distance zone (1, 2 or 3): ");
+    if (scanf("%d", &zone) != 1)
+    {
         printf("Rejected: Distance zone must be 1, 2 or 3.\n");
         return 1;
+    }
+    if (zone < 1 || zone > 3)
+    {
+        printf("Rejected: Distance zone must be 1, 2 or 3.\n");
+        return 1;
+    }
+
     if (tents == 0 && chairs == 0)
     {
         printf("Rejected: The order must have at least one tent or chair.\n");
         return 1;
     }
-        }
+
     /* Tent rate: the total number of tents sets the rate for every tent */
     if (tents == 0)
     {
@@ -97,23 +94,12 @@ int main(void)
         chair_rate = CHAIR_RATE_3;
     }
 
-    /* Transport fee by distance zone */
-    switch (zone) {
-        case ZONE_WITHIN_TOWN:
-            transport = TRANSPORT_ZONE1;
-            zone_name = "Zone 1 (within town)";
-            break;
-        case ZONE_UP_TO_30KM:
-            transport = TRANSPORT_ZONE2;
-            zone_name = "Zone 2 (up to 30 km)";
-            break;
-        case ZONE_OVER_30KM:
-            transport = TRANSPORT_ZONE3;
-            zone_name = "Zone 3 (over 30 km)";
-            break;
-        default:
-            printf("Rejected: Distance zone must be 1, 2 or 3.\n");
-            return 1;
+    /* Transport: once per order, by zone */
+    switch (zone)
+    {
+        case 1:  transport = TRANSPORT_1; break;
+        case 2:  transport = TRANSPORT_2; break;
+        default: transport = TRANSPORT_3; break;
     }
 
     tent_hire  = tents * tent_rate;
@@ -131,8 +117,8 @@ int main(void)
            "Tent hire:", tent_hire, tents, tent_rate);
     printf("%-14s %10d UGX   (%d chairs at %d each)\n",
            "Chair hire:", chair_hire, chairs, chair_rate);
-    printf("%-14s %10d UGX   (%s)\n",
-       "Transport:", transport, zone_name);
+    printf("%-14s %10d UGX   (zone %d)\n",
+           "Transport:", transport, zone);
     printf("%-14s %10d UGX\n", "TOTAL:", total);
 
     printf("\nPress Enter to close...");
