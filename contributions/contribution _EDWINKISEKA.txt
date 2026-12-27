@@ -1,0 +1,13 @@
+Name: Kiseka Edwin
+GitHub Username: EDWINKISEKA
+Group: 24
+Case: 34, Version D
+Role: Flowchart Designer
+
+My contribution to the group project involved creating, designing and editing the flowchart for Case 34, Version D using Draw.io.
+
+I organized the flowchart to clearly represent the program's logic, input, processing, decision-making and output. I also edited and improved the flowchart to make it clear, organized and easy to understand.
+
+After completing the flowchart, I saved it in Draw.io, PDF and PNG formats. I successfully committed and pushed the three files to the design folder of our group GitHub repository, making them accessible to all group members.
+
+Commit ID: b254bdb
