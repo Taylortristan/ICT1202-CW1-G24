@@ -1,0 +1,13 @@
+Name:   Ssempira Arnold
+course: Bachelor of information and technology
+Role:  coding
+Reg No: VU-BIT-2607-1064-DAY
+
+Contributions
+l produced the code work for case 34 tent and Hire
+l produced the screenshot of my row 
+
+my main commits
+f46009b; I have added the version of my code here because l carefully read the question clearly and l came up with this version
+
+9b8de70; l have add the screenshot of my test row 4
