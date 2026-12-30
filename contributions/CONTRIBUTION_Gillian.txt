@@ -4,5 +4,5 @@ role: coder
 wat i did; C program for case 34
           personal screenshot for row 8(tests/row8_Gillian.png)
 
-my commits (short commit ID): 7563673 cw1_g24.c for case version D
-                    f18aa12 personal test row 8 screenshot for Gillian
+my commits (short commit ID): 7903472 cw1_g24.c for case 34 version D
+                              f18aa12 personal test row 8 screenshot for Gillian
