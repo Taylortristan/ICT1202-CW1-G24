@@ -1,6 +1,7 @@
 Repository: https://github.com/Taylortristan/ICT1202-CW1-G24
-Final tag: cw1-final
-Commit ID: <PASTE THE 40-CHARACTER ID FROM: git rev-parse cw1-final>
+Branch: main
+Final tag: Not created
+Commit ID: e8de924b8cc92190cb88cf7f233193c392c61798
 
 ICT 1202 PROGRAMMING FUNDAMENTALS - COURSEWORK ONE
 Tent and Chair Hire Calculator
@@ -22,7 +23,7 @@ GitHub account:    Taylortristan
 Personal test row: 2 (tests/row2_Aeko.png)
 
 Name:              Tracey Kasemiire
-Reg. number:       <Tracey's registration number>
+Reg. number:       VU-BBC-2607-3265-DAY
 Role:              Problem analyst, pseudocode writer
 Git author name:   Tracey Kasemiire
 
@@ -53,7 +54,7 @@ Name:              BillClinton Akandwanaho
 Reg. number:       VU-BAE-2607-2323-DAY
 Role:              Independent Tester & Documentation Reviewer
 Git author name    cestclinton
-Personal test row  3 (tests/row3_BILLCLINTON_AKANDWANAHO.png)
+Personal test row  5 (tests/row5_BILLCLINTON_AKANDWANAHO.png)
 
 Name:              <member 8 full name>
 Reg. number:       <member 8 registration number>
