@@ -35,9 +35,9 @@ Personal test row: 3 (tests/row3_keron.c.png)
 
 Name:              Ssempila Arnold
 Reg. number:       VU-BIT-2607-1064-DAY
-Role:              <Arnold to confirm his role>
+Role:              coder
 Git author name:   arnoldgizi57
-Personal test row: 4 (tests/row4_<name>.png, still to be added)
+Personal test row: 4 (tests/row4 tests/row4_Arnold.png)
 
 Name:              Muyingo aldrine
 Reg. number:       VU-BBC-2607-4768-DAY
