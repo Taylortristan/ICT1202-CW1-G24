@@ -43,9 +43,11 @@ Reg. number:       VU-BBC-2607-4768-DAY
 Role:              Flowchart designer
 Git author name    aldrine-muyingo 
 
-Name:              <member 6 full name>
-Reg. number:       <member 6 registration number>
-Role:              <member 6 role>
+Name:              Ashaba Gillian
+Reg. number:       VU-BIT-2607-1308-DAY
+Role:              coder
+Git author name    gillian-glitch
+Personal test row  8 (tests/row8_Gillian.png)
 
 Name:              <member 7 full name>
 Reg. number:       <member 7 registration number>
