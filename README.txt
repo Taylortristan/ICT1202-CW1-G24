@@ -45,7 +45,7 @@ Git author name    aldrine-muyingo
 
 Name:              Ssennono Vicent Magezi
 Reg. number:       VU-BBC-2607-1541
-Role:              coder, Pseudocode writer 
+Role:              Coder, pseudocode writer 
 
 Name:              <member 7 full name>
 Reg. number:       <member 7 registration number>
