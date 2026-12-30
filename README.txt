@@ -45,7 +45,7 @@ Role:              Flowchart designer
 Git author name    aldrine-muyingo 
 
 Name:              Ssennono Vicent Magezi
-Reg. number:       VU-BBC-2607-1541
+Reg. number:       VU-BBC-2607-1541-DAY
 Role:              Coder, pseudocode writer
 Git author name:   SsennonoVicentMagezi
 

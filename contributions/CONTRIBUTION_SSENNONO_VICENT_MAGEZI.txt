@@ -1,0 +1,10 @@
+Name:          Ssennono Vicent Magezi
+Reg. number:   VU-BBC-2607-1541-DAY
+Role:          Tester,
+
+What I produced:
+  - Ran the program for test rows 0 to 9 and committed the screenshots in tests/
+  - Compared the program output with the test-data sheet; all 10 rows match
+  - Filled in the README group member table
+
+My main commits (short commit IDs):
