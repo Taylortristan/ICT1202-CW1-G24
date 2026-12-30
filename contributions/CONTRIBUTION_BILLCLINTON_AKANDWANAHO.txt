@@ -6,9 +6,9 @@ Group: 24 – Day Cohort
 Course: ICT1202 – Programming Fundamentals  
 Case: 34, Version D – Tent and Chair Hire Service Calculator
 
-Area of Contribution: Independent Testing
+Area of Contribution: Independent Testing and documentation reviewing.
 
-I contributed to the Group 24 coursework through independent testing of the C program.
+I contributed to the Group 24 coursework through independent testing of the C program .
 
 My activities included:
 
