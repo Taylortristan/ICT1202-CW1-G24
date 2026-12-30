@@ -1,6 +1,6 @@
 Repository: https://github.com/Taylortristan/ICT1202-CW1-G24
 Branch: main
-Final tag: Not created
+Final tag: cw1-final
 Commit ID: e8de924b8cc92190cb88cf7f233193c392c61798
 
 ICT 1202 PROGRAMMING FUNDAMENTALS - COURSEWORK ONE
@@ -54,7 +54,7 @@ Name:              BillClinton Akandwanaho
 Reg. number:       VU-BAE-2607-2323-DAY
 Role:              Independent Tester & Documentation Reviewer
 Git author name    cestclinton
-Personal test row  3 (tests/row5_BILLCLINTON_AKANDWANAHO.png)
+Personal test row  3 (tests/row3_BILLCLINTON_AKANDWANAHO.png)
 
 Name:              <member 8 full name>
 Reg. number:       <member 8 registration number>
