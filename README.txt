@@ -49,9 +49,11 @@ Role:              coder
 Git author name    gillian-glitch
 Personal test row  8 (tests/row8_Gillian.png)
 
-Name:              <member 7 full name>
-Reg. number:       <member 7 registration number>
-Role:              <member 7 role>
+Name:              BillClinton Akandwanaho
+Reg. number:       VU-BAE-2607-2323-DAY
+Role:              Independent Tester & Documentation Reviewer
+Git author name    cestclinton
+Personal test row  3 (tests/row3_BILLCLINTON_AKANDWANAHO.png)
 
 Name:              <member 8 full name>
 Reg. number:       <member 8 registration number>
@@ -64,10 +66,6 @@ Role:              <member 8 role>
 Name:              <member 9 full name>
 Reg. number:       <member 9 registration number>
 Role:              <member 9 role>
-
-Name:              <member 10 full name>
-Reg. number:       <member 10 registration number>
-Role:              <member 10 role>
 
 
 ----------------------------------------------------------------------
