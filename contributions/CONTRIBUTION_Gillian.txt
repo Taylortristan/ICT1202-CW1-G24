@@ -1,0 +1,6 @@
+name: Gillian
+reg no: VU-BIT-2607-1308-DAY
+role: coder
+wat i did; C program for case 34
+          personal screenshot for row 8(tests/row8_Gillian.png)
+my commits (short commit ID): f18aa12 personal test row 8 screenshot for Gilian
