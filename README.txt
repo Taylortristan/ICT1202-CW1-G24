@@ -1,6 +1,7 @@
 Repository: https://github.com/Taylortristan/ICT1202-CW1-G24
+Branch: main
 Final tag: cw1-final
-Commit ID: <PASTE THE 40-CHARACTER ID FROM: git rev-parse cw1-final>
+Commit ID: e8de924b8cc92190cb88cf7f233193c392c61798
 
 ICT 1202 PROGRAMMING FUNDAMENTALS - COURSEWORK ONE
 Tent and Chair Hire Calculator
@@ -22,7 +23,7 @@ GitHub account:    Taylortristan
 Personal test row: 2 (tests/row2_Aeko.png)
 
 Name:              Tracey Kasemiire
-Reg. number:       <Tracey's registration number>
+Reg. number:       VU-BBC-2607-3265-DAY
 Role:              Problem analyst, pseudocode writer
 Git author name:   Tracey Kasemiire
 
@@ -45,11 +46,21 @@ Git author name    aldrine-muyingo
 
 Name:              Ssennono Vicent Magezi
 Reg. number:       VU-BBC-2607-1541
-Role:              Coder, pseudocode writer 
+Role:              Coder, pseudocode writer
+Git author name:   SsennonoVicentMagezi
 
-Name:              <member 7 full name>
-Reg. number:       <member 7 registration number>
-Role:              <member 7 role>
+Name:              Ashaba Gillian
+Reg. number:       VU-BIT-2607-1308-DAY
+Role:              coder
+Git author name    gillian-glitch
+Personal test row  8 (tests/row8_Gillian.png)
+>>>>>>> 8a72a8e7a5a8a85d5e584d4b5a149ea126ca333b
+
+Name:              BillClinton Akandwanaho
+Reg. number:       VU-BAE-2607-2323-DAY
+Role:              Independent Tester & Documentation Reviewer
+Git author name    cestclinton
+Personal test row  3 (tests/row3_BILLCLINTON_AKANDWANAHO.png)
 
 Name:              <member 8 full name>
 Reg. number:       <member 8 registration number>
@@ -62,10 +73,6 @@ Role:              <member 8 role>
 Name:              <member 9 full name>
 Reg. number:       <member 9 registration number>
 Role:              <member 9 role>
-
-Name:              <member 10 full name>
-Reg. number:       <member 10 registration number>
-Role:              <member 10 role>
 
 
 ----------------------------------------------------------------------
