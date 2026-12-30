@@ -91,7 +91,7 @@ int main(void)
     /* ---------- Process: chair hire (band of the total sets the price) ---------- */
     if (chairs <= CHAIR_BAND1_MAX) {
         chairRate = CHAIR_RATE1;
-    } else if (chairs <= CHAIR_BAND1_MAX) {
+    } else if (chairs <= CHAIR_BAND2_MAX) {
         chairRate = CHAIR_RATE2;
     } else {
         chairRate = CHAIR_RATE3;
