@@ -61,9 +61,10 @@ Role:              Independent Tester & Documentation Reviewer
 Git author name    cestclinton
 Personal test row  3 (tests/row3_BILLCLINTON_AKANDWANAHO.png)
 
-Name:              <member 8 full name>
-Reg. number:       <member 8 registration number>
-Role:              <member 8 role>
+Name:              KISEKA EDWIN
+Reg. number:       VU-BIT-2607-2119-DAY
+Role:              FLOWCHART DESIGN AND PSEUDO CODE ASSISTANCE
+Git author name    EDWINKISEKA
 
 Name:              <member 8 full name>
 Reg. number:       <member 8 registration number>
@@ -73,9 +74,6 @@ Name:              <member 9 full name>
 Reg. number:       <member 9 registration number>
 Role:              <member 9 role>
 
-Name: KISEKA EDWIN
-Reg. number: VU-BIT-2607-2119-DAY
-Role: flow chart designer
 -------------------------------------------------------------------
 WHAT THE PROGRAM DOES
 
