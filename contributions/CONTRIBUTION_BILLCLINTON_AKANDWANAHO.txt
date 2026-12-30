@@ -1,0 +1,30 @@
+INDIVIDUAL CONTRIBUTION
+
+NAME: BILLCLINTON AKANDWANAHO
+Registration Number: VU-BAE-2607-2323-DAY  
+Group: 24 – Day Cohort  
+Course: ICT1202 – Programming Fundamentals  
+Case: 34, Version D – Tent and Chair Hire Service Calculator
+
+Area of Contribution: Independent Testing
+
+I contributed to the Group 24 coursework through independent testing of the C program.
+
+My activities included:
+
+1. Opening and running the group's C program using Dev-C++ IDE.
+2. Testing my assigned test case, Row 3, using the lecturer's provided test data.
+3. Entering 5 tents, 300 chairs and distance zone 1.
+4. Verifying the tent hire, chair hire and transport calculations.
+5. Confirming that the program produced the expected total of UGX 730,000.
+6. Capturing and saving my personal test screenshot as evidence.
+
+Personal Test Evidence
+
+Test row: Row 3  
+Expected total: UGX 730,000  
+Actual total: UGX 730,000  
+Result: PASS
+
+
+
