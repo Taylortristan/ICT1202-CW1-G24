@@ -54,7 +54,6 @@ Reg. number:       VU-BIT-2607-1308-DAY
 Role:              coder
 Git author name    gillian-glitch
 Personal test row  8 (tests/row8_Gillian.png)
->>>>>>> 8a72a8e7a5a8a85d5e584d4b5a149ea126ca333b
 
 Name:              BillClinton Akandwanaho
 Reg. number:       VU-BAE-2607-2323-DAY
