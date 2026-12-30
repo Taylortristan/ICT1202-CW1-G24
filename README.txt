@@ -43,9 +43,9 @@ Reg. number:       VU-BBC-2607-4768-DAY
 Role:              Flowchart designer
 Git author name    aldrine-muyingo 
 
-Name:              <member 6 full name>
-Reg. number:       <member 6 registration number>
-Role:              <member 6 role>
+Name:              Ssennono Vicent Magezi
+Reg. number:       VU-BBC-2607-1541
+Role:              coder, Pseudocode writer 
 
 Name:              <member 7 full name>
 Reg. number:       <member 7 registration number>
