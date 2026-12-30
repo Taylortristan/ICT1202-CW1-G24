@@ -12,7 +12,7 @@ Problem:          Event and Venue Hire - tent and chair hire by quantity band,
                   plus transport by distance zone
 Client:           A small events company
 
-----------------------------------------------------------------------
+---------------------------------------------------------------------
 GROUP MEMBERS
 ----------------------------------------------------------------------
 Name:              Aeko Abadi
@@ -73,10 +73,12 @@ Name:              <member 9 full name>
 Reg. number:       <member 9 registration number>
 Role:              <member 9 role>
 
-
-----------------------------------------------------------------------
+Name: KISEKA EDWIN
+Reg. number: VU-BIT-2607-2119-DAY
+Role: flow chart designer
+-------------------------------------------------------------------
 WHAT THE PROGRAM DOES
-----------------------------------------------------------------------
+
 The program asks for the number of tents (0 to 20), the number of chairs
 (0 to 1000) and the distance zone (1 = within town, 2 = up to 30 km,
 3 = over 30 km). It works out the tent hire, the chair hire and the
