@@ -6,10 +6,17 @@ const int TENT_RATE_LOW  = 120000;  /* 1 to 4 tents, per tent    */
 const int TENT_RATE_HIGH = 100000;  /* 5 to 20 tents, per tent   */
 const int CHAIR_RATE_1   = 1000;    /* 0 to 99 chairs, per chair */
 const int CHAIR_RATE_2   = 800;     /* 100 to 299 chairs         */
-const int CHAIR_RATE_3   = 600;     /* 300 to 1000 chairs        */
-const int TRANSPORT_1    = 50000;   /* zone 1, within town       */
-const int TRANSPORT_2    = 100000;  /* zone 2, up to 30 km       */
-const int TRANSPORT_3    = 180000;  /* zone 3, over 30 km        */
+const int CHAIR_RATE_3   = 600;     /* 300 to 1000 chairs */
+
+/* Distance zone codes (what the client types) */
+#define ZONE_WITHIN_TOWN   1
+#define ZONE_UP_TO_30KM    2
+#define ZONE_OVER_30KM     3
+
+/* Transport charge for each zone, once per order (UGX) */
+#define TRANSPORT_1        50000    /* zone 1, within town */
+#define TRANSPORT_2        100000   /* zone 2, up to 30 km */
+#define TRANSPORT_3        180000   /* zone 3, over 30 km  */
 
 int main(void)
 {
@@ -54,7 +61,7 @@ int main(void)
         printf("Rejected: Distance zone must be 1, 2 or 3.\n");
         return 1;
     }
-    if (zone < 1 || zone > 3)
+    if (zone < ZONE_WITHIN_TOWN || zone > ZONE_OVER_30KM)
     {
         printf("Rejected: Distance zone must be 1, 2 or 3.\n");
         return 1;
@@ -97,9 +104,18 @@ int main(void)
     /* Transport: once per order, by zone */
     switch (zone)
     {
-        case 1:  transport = TRANSPORT_1; break;
-        case 2:  transport = TRANSPORT_2; break;
-        default: transport = TRANSPORT_3; break;
+        case ZONE_WITHIN_TOWN:
+            transport = TRANSPORT_1;
+            break;
+        case ZONE_UP_TO_30KM:
+            transport = TRANSPORT_2;
+            break;
+        case ZONE_OVER_30KM:
+            transport = TRANSPORT_3;
+            break;
+        default:
+            printf("Rejected: Distance zone must be 1, 2 or 3.\n");
+            return 1;
     }
 
     tent_hire  = tents * tent_rate;
