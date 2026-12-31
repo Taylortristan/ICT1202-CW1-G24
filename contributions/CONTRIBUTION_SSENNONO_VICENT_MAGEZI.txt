@@ -1,15 +1,17 @@
 Name:          Ssennono Vicent Magezi
 Reg. number:   VU-BBC-2607-1541-DAY
-Role:          Coder, Pseudocode writer
+Role:          Coder, Flowchart designer
 
 What I produced:
-- Wrote a proposed rewrite of design/pseudocode.txt (commit 5154523); the group kept Tracey's version because it matches the tested code 
-- named constants with SET, separate "not a whole number" and range checks for
-  tents, chairs and zone, the tent, chair and transport ladders, and the slip output.
-- Checked every rejection message and every ladder limit against the C code.
+-Changed the transport switch in src/cw1_g24.c to use #define zone codes
+(ZONE_WITHIN_TOWN, ZONE_UP_TO_30KM, ZONE_OVER_30KM), used them in the zone range check,
+and replaced the catch-all default with an explicit case for zone 3 plus a safety-net default.
+Re-tested all 10 test rows.
 - submitted screenshots for my personal row (1), 
 - Updated the README txt file with my details
-
+-Added #define zone codes in switch and add default safety net for invalid zones
 
 My main commits (short commit IDs):
 -5154523 - Pseudocode writing
+-4cf9ef1 - Flowchat designing 
+-28e5167 - Added #define zone codes in switch and add default safety net for invalid zones
