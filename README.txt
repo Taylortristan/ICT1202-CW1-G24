@@ -65,6 +65,10 @@ Reg. number:       VU-BIT-2607-2119-DAY
 Role:              FLOWCHART DESIGN AND PSEUDO CODE ASSISTANCE
 Git author name    EDWINKISEKA
 
+Name:               ASASIRA MELVIS
+Reg. number:        VU-BSE-2607-3461-DAY
+Git author name:    melvisasasira
+Personal test row:  row1_ASASIRA_MELVIS.png
 -------------------------------------------------------------------
 WHAT THE PROGRAM DOES
 
