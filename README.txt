@@ -1,7 +1,6 @@
 Repository: https://github.com/Taylortristan/ICT1202-CW1-G24
-Branch: main
 Final tag: cw1-final
-Commit ID: e8de924b8cc92190cb88cf7f233193c392c61798
+Commit ID: 66163a40d3547251cbe5fe7bad36b20a8a16bdf1
 
 ICT 1202 PROGRAMMING FUNDAMENTALS - COURSEWORK ONE
 Tent and Chair Hire Calculator
