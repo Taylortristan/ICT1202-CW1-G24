@@ -45,7 +45,7 @@ Git author name    aldrine-muyingo
 
 Name:              Ssennono Vicent Magezi
 Reg. number:       VU-BBC-2607-1541-DAY
-Role:              Coder, pseudocode writer
+Role:              Coder, Flowchart designer
 Git author name:   SsennonoVicentMagezi
 
 Name:              Ashaba Gillian
