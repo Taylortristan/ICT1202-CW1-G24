@@ -8,6 +8,8 @@ My contribution to the group project involved creating, designing and editing th
 
 I organized the flowchart to clearly represent the program's logic, input, processing, decision-making and output. I also edited and improved the flowchart to make it clear, organized and easy to understand.
 
+I tested my assigned personal test row (Row 9), verified the program’s output and documented the results with a screenshot (tests/row9_KISEKA_EDWIN.png).
+
 After completing the flowchart, I saved it in Draw.io, PDF and PNG formats. I successfully committed and pushed the three files to the design folder of our group GitHub repository, making them accessible to all group members.
 
 Commit ID: b254bdb
