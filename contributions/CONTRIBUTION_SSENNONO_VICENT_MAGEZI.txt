@@ -3,7 +3,7 @@ Reg. number:   VU-BBC-2607-1541-DAY
 Role:          Coder, Pseudocode writer
 
 What I produced:
-- Rewrote design/pseudocode.txt 
+- Wrote a proposed rewrite of design/pseudocode.txt (commit 5154523); the group kept Tracey's version because it matches the tested code 
 - named constants with SET, separate "not a whole number" and range checks for
   tents, chairs and zone, the tent, chair and transport ladders, and the slip output.
 - Checked every rejection message and every ladder limit against the C code.

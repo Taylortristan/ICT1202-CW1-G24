@@ -1,82 +1,65 @@
 START
-    SET TENT_BAND1_MAX = 4
-    SET TENT_RATE1 = 120000
-    SET TENT_RATE2 = 100000
-    SET TENT_MAX = 20
-    SET CHAIR_BAND1_MAX = 99
-    SET CHAIR_BAND2_MAX = 299
-    SET CHAIR_RATE1 = 1000
-    SET CHAIR_RATE2 = 800
-    SET CHAIR_RATE3 = 600
-    SET CHAIR_MAX = 1000
-    SET ZONE1_FEE = 50000
-    SET ZONE2_FEE = 100000
-    SET ZONE3_FEE = 180000
-
-    OUTPUT "TENT AND CHAIR HIRE CALCULATOR"
-    OUTPUT "Client: Small events company"
-    OUTPUT "Group: G24 (Case 34, Version D, Day cohort)"
+    OUTPUT "Tent and Chair Hire Calculator"
+    OUTPUT "Client: A small events company"
+    OUTPUT "Group number: 24"
 
     INPUT tents
-    IF tents is not a whole number OR tents < 0 OR tents > TENT_MAX THEN
-        OUTPUT "Rejected: Number of tents must be from 0 to 20 (you entered tents). No slip is printed."
+    IF tents is not a whole number OR tents < 0 OR tents > 20 THEN
+        OUTPUT "Rejected: Number of tents must be 0 to 20."
         END
     END IF
 
     INPUT chairs
-    IF chairs is not a whole number OR chairs < 0 OR chairs > CHAIR_MAX THEN
-        OUTPUT "Rejected: Number of chairs must be a whole number. No slip is printed.."
+    IF chairs is not a whole number OR chairs < 0 OR chairs > 1000 THEN
+        OUTPUT "Rejected: Number of chairs must be 0 to 1000."
         END
     END IF
 
     INPUT zone
     IF zone is not a whole number OR zone < 1 OR zone > 3 THEN
-        OUTPUT "Rejected: Distance zone must be 1, 2 or 3. No slip is printed."
+        OUTPUT "Rejected: Distance zone must be 1, 2 or 3."
         END
     END IF
 
     IF tents = 0 AND chairs = 0 THEN
-        OUTPUT "Rejected: The order must have at least one tent or chair. No slip is printed."
+        OUTPUT "Rejected: The order must have at least one tent or chair."
         END
     END IF
 
-    ELSE IF tents <= TENT_BAND1_MAX THEN
-        SET tentRate = TENT_RATE1
+    IF tents = 0 THEN
+        tent_rate = 0
+    ELSE IF tents <= 4 THEN
+        tent_rate = 120000
     ELSE
-        SET tentRate = TENT_RATE2
+        tent_rate = 100000
     END IF
-    CALCULATE tentHire = tents * tentRate
 
-    IF chairs <= CHAIR_BAND1_MAX THEN
-        SET chairRate = CHAIR_RATE1
-    ELSE IF chairs <= CHAIR_BAND2_MAX THEN
-        SET chairRate = CHAIR_RATE2
+    IF chairs <= 99 THEN
+        chair_rate = 1000
+    ELSE IF chairs <= 299 THEN
+        chair_rate = 800
     ELSE
-        SET chairRate = CHAIR_RATE3
+        chair_rate = 600
     END IF
-    CALCULATE chairHire = chairs * chairRate
 
     IF zone = 1 THEN
-        SET transport = ZONE1_FEE
-        SET zoneName = "Zone 1 (within town)"
+        transport = 50000
     ELSE IF zone = 2 THEN
-        SET transport = ZONE2_FEE
-        SET zoneName = "Zone 2 (up to 30 km)"
+        transport = 100000
     ELSE
-        SET transport = ZONE3_FEE
-        SET zoneName = "Zone 3 (over 30 km)"
+        transport = 180000
     END IF
 
-    CALCULATE total = tentHire + chairHire + transport
+    tent_hire = tents * tent_rate
+    chair_hire = chairs * chair_rate
+    total = tent_hire + chair_hire + transport
+
+    receipt = last 6 digits of current time
 
     OUTPUT "HIRE SLIP"
-    OUTPUT "Tents:", tents, "x UGX", tentRate
-    OUTPUT "Chairs:", chairs, "x UGX", chairRate
-    OUTPUT "Transport:", zoneName
-    OUTPUT "Tent hire: UGX", tentHire
-    OUTPUT "Chair hire: UGX", chairHire
-    OUTPUT "Transport: UGX", transport
-    OUTPUT "TOTAL: UGX", total
-    OUTPUT "Items hired:", tents, "tent(s) and", chairs, "chair(s)"
-    OUTPUT "Thank you for choosing our hire service."
+    OUTPUT "Receipt No: G24-xxxxxx"
+    OUTPUT "Tent hire: UGX tent_hire (tents at tent_rate each)"
+    OUTPUT "Chair hire: UGX chair_hire (chairs at chair_rate each)"
+    OUTPUT "Transport: UGX transport (zone zone)"
+    OUTPUT "TOTAL: UGX total"
 END
