@@ -64,6 +64,7 @@ Name:              KISEKA EDWIN
 Reg. number:       VU-BIT-2607-2119-DAY
 Role:              FLOWCHART DESIGN AND PSEUDO CODE ASSISTANCE
 Git author name    EDWINKISEKA
+Personal test row: 9 (test/row9_KISEKA_EDWIN.png)
 
 Name:               ASASIRA MELVIS
 Reg. number:        VU-BSE-2607-3461-DAY
