@@ -37,7 +37,7 @@ Name:              Ssempila Arnold
 Reg. number:       VU-BIT-2607-1064-DAY
 Role:              coder
 Git author name:   arnoldgizi57
-Personal test row: 4 (tests/row4 tests/row4_Arnold.png)
+Personal test row: 4 (tests/row4_Arnold.png)
 
 Name:              Muyingo aldrine
 Reg. number:       VU-BBC-2607-4768-DAY
@@ -65,14 +65,6 @@ Name:              KISEKA EDWIN
 Reg. number:       VU-BIT-2607-2119-DAY
 Role:              FLOWCHART DESIGN AND PSEUDO CODE ASSISTANCE
 Git author name    EDWINKISEKA
-
-Name:              <member 8 full name>
-Reg. number:       <member 8 registration number>
-Role:              <member 8 role>
-
-Name:              <member 9 full name>
-Reg. number:       <member 9 registration number>
-Role:              <member 9 role>
 
 -------------------------------------------------------------------
 WHAT THE PROGRAM DOES
@@ -128,7 +120,7 @@ CONTENTS OF THE ZIP
 src/cw1_g24.c              the program
 analysis/analysis.txt      problem analysis: inputs, process and outputs
 design/pseudocode.txt      pseudocode for the whole program
-design/group24_flow_chart.c.drawio.pdf   flowchart for the whole program
+design/                    flowcharts (Keron, Vicent and Edwin Kiseka)
 tests/row0.png to row9.png one screenshot for each test row
 tests/rowN_<name>.png      each member's personal test row
 contributions/             one CONTRIBUTION_<name>.txt for every member
