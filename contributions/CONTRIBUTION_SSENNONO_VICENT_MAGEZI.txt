@@ -1,10 +1,15 @@
 Name:          Ssennono Vicent Magezi
 Reg. number:   VU-BBC-2607-1541-DAY
-Role:          Tester,
+Role:          Coder, Pseudocode writer
 
 What I produced:
-  - Ran the program for test rows 0 to 9 and committed the screenshots in tests/
-  - Compared the program output with the test-data sheet; all 10 rows match
-  - Filled in the README group member table
+- Rewrote design/pseudocode.txt 
+- named constants with SET, separate "not a whole number" and range checks for
+  tents, chairs and zone, the tent, chair and transport ladders, and the slip output.
+- Checked every rejection message and every ladder limit against the C code.
+- submitted screenshots for my personal row (1), 
+- Updated the README txt file with my details
+
 
 My main commits (short commit IDs):
+-5154523 - Pseudocode writing
